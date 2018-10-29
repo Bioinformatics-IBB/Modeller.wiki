@@ -2,7 +2,7 @@
 # Welcome to the Modeller wiki!
 
 
-### Here we are implementing Automation, clustering of codes, redefining functions of Modeller™(Salilab's).😊 
+### Here we are implementing Automation, clustering of codes, redefining functions of Modeller™(Salilab's) for Ubuntu.😊 
 ***
 ## **A project for our own understanding of Modeller™ as well as bioinformatics.**
 
